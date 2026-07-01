@@ -24,9 +24,9 @@ def load_data_from_sheets():
         return pd.DataFrame()
 
 # --- STREAMLIT UI ---
-st.set_page_config(page_title="Online Office Inventory Tracker", layout="wide")
-st.title("📦 Cloud Office Inventory Database")
-st.markdown("Connected Live to Google Sheets")
+st.set_page_config(page_title="Inventory Tracker", layout="wide")
+st.title("Inventory Tracker")
+st.markdown("")
 
 try:
     from streamlit_gsheets import GSheetsConnection
