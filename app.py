@@ -69,7 +69,7 @@ with st.sidebar.form(key='inventory_form', clear_on_submit=True):
     
     acquisition_date = st.date_input("Acquisition Date", datetime.now())
     
-    submit_button = st.form_submit_button(label='Save to Google Sheets')
+    submit_button = st.form_submit_button(label='Save')
 
 if submit_button:
     if final_item_name and final_area and final_location and final_owner:
